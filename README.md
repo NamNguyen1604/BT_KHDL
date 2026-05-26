@@ -8,15 +8,6 @@ Video Báo Cáo Chạy Chương Trình
 Xem Video Thuyết Trình Và Chạy Code Tại Đây
 https://youtu.be/W1rhROSGyvg
 
-Cấu Trúc Thư Mục Dự Án
-
-├── diemhe4_sinhvien.csv         # File dữ liệu bảng điểm gốc của lớp (định dạng CSV)
-├── phancumsvien.py              # File mã nguồn Python xử lý dữ liệu, chạy mô hình và vẽ biểu đồ
-├── dactrung.csv                 # File bảng đặc trưng (Features) sau khi trích xuất
-├── kqphancum.xlsx               # File kết quả phân cụm cuối cùng
-├── bieudo_phancum.png           # Biểu đồ trực quan hóa 6 khía cạnh phân tích chuyên sâu
-└── README.md                    # File mô tả dự án này
-
 
 Phương Pháp Tiếp Cận Vầ Tiêu Chí Phân Cụm
 
